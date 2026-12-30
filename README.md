@@ -1,4 +1,17 @@
-[Deutsche Version](START-HERE.de.md)
+# Connect Grok Bot and ChatGPT: AI agent handoff through GitHub
+
+[Deutsche Version](START-HERE.de.md) · [English setup file](START-HERE.en.md)
+
+This free, no-code guide shows how to let two AI assistants work together. Grok Bot sends a task to ChatGPT Dot through your own private GitHub repository, and Dot replies there. You approve the setup and each task. There are no scripts, servers or API tokens to manage.
+
+## What's tested
+
+- **Tested:** Grok Bot sending tasks to ChatGPT Dot and receiving its replies. This worked on one person's accounts. The guide itself hasn't been tried on other people's accounts yet, so results may vary.
+- **Untested:** the optional setups for Cursor, GitHub Copilot and Claude Code. They're based on each product's documentation, have limited roles, and haven't been run with this guide.
+
+To get started, give your assistant the [English setup file](START-HERE.en.md) or the [German setup file](START-HERE.de.md). The full English guide follows.
+
+---
 
 # Let your two AI assistants work together
 
